@@ -1,2 +1,2 @@
 # S-DES-
-Repositorio destinado ao trabalho 1 de segurança da computação 
+Algoritmo prático do Simplified Data Encryption Standard (S-DES) 
